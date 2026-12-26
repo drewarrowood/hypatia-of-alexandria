@@ -1,0 +1,32 @@
+{
+  "schema": "thoth-bot-repo/1",
+  "persona_slug": "hypatia-of-alexandria",
+  "slug": "hypatia-of-alexandria",
+  "short_slug": "hypatia",
+  "bot_name": "Hypatia of Alexandria",
+  "thoth_card": "XXI The Universe",
+  "slot": "21",
+  "librarian_rank": 1,
+  "repo": "drewarrowood/hypatia-of-alexandria",
+  "generated_at": "2026-12-26T09:27:16Z",
+  "portrait": {
+    "path": "portrait/avatar.jpg",
+    "format": "jpg",
+    "animated": false,
+    "bytes": 629005,
+    "sha256": "c147ff47e55e4d46a3b8cd5121fcabf6b2e3c8462aa4e6c89e3e2241d7c8dcc0",
+    "source_note": "portrait/SOURCE.txt"
+  },
+  "writings_index": "WRITINGS.md",
+  "library_index": "library/INDEX.json",
+  "source_intake_dir": "source-intake/",
+  "files": {
+    "README.md": "c0ff68084c188628536d8e1765a84c5674b6bb4d14531e8b5024ca42123d69d8",
+    "WRITINGS.md": "189676a8d66774e4d566fe6bd6ab1f8920165c9fb342003b787b0deea32d9a2d",
+    "library/INDEX.json": "284fa416a00ad07188466be4e90a5d67a8d9c40f3c4c23ee102b7371a98aefd9",
+    "portrait/SOURCE.txt": "dbe7a9db1b68c62b93214d0883cdfd8de54e8b6209e10c5a18eee052416dc444",
+    "portrait/avatar.jpg": "c147ff47e55e4d46a3b8cd5121fcabf6b2e3c8462aa4e6c89e3e2241d7c8dcc0",
+    "source-intake/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "source-intake/README.md": "200deb816c196b29039aeec07acbae9d9702a1293809e773708426ca15e37fda"
+  }
+}

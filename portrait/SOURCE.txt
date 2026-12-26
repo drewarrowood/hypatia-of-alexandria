@@ -1,0 +1,7 @@
+Persona: Hypatia of Alexandria
+Primary portrait: portrait/avatar.jpg
+Format: Static JPEG (jpg)
+Animated: false
+Bytes: 629005
+SHA-256: c147ff47e55e4d46a3b8cd5121fcabf6b2e3c8462aa4e6c89e3e2241d7c8dcc0
+Provenance: Exported persona portrait synced via Thoth deck Librarian protocol.
